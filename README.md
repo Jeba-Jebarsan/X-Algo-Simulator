@@ -44,8 +44,8 @@ This project is a **standalone frontend application** built with React, Vite, an
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/x-algo-pro-simulator.git
-   cd x-algo-pro-simulator
+   git clone https://github.com/Jeba-Jebarsan/X-Algo-Simulator.git
+   cd X-Algo-Simulator
    ```
 
 2. **Install dependencies**
