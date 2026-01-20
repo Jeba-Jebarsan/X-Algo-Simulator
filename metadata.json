@@ -1,0 +1,6 @@
+
+{
+  "name": "X-Algo Pro Simulator",
+  "description": "A high-fidelity visual simulator for the X recommendation algorithm, featuring predicted action sliders, author diversity decay modeling, and strategic scenario testing.",
+  "requestFramePermissions": []
+}
